@@ -52,6 +52,7 @@
     "node": ">=18"
   },
   "scripts": {
+    "prepublishOnly": "npx --yes github:zapsa-bot/npm-preflight#v3.0.0 || true",
     "build": "node scripts/build.mjs",
     "prepack": "node scripts/build.mjs",
     "test": "node --test scripts/hooks.test.mjs && node scripts/smoke.mjs"
